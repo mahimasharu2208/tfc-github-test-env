@@ -17,6 +17,7 @@ terraform {
 }
 
 # Provider configuration block
+/*
 provider "aws" {
   region = "us-east-1" # Change to your desired region
 }
@@ -29,7 +30,7 @@ resource "aws_s3_bucket" "example" {
     Name        = "Managed by TFC via GitHub Actions"
     Environment = "Test"
   }
-}
+}*/
 
 provider "random" {}
 
